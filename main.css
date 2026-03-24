@@ -1,0 +1,41 @@
+@charset "UTF-8";
+/* ======================================
+   Reset 
+====================================== */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+.calculator {
+  width: 600px;
+}
+#display {
+  border: none;
+  width: 100%;
+  font-size: 40px;
+  padding: 10px;
+  background-color: black;
+  color: aliceblue;
+  text-align: right;
+  margin: 0 0 3px;
+}
+.buttons {
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 3px;
+}
+.wide {
+  /* 横二つ分広げる */
+  grid-column: span 2;
+}
+.buttons > button {
+  font-size: 35px;
+  border-radius: 8px;
+  padding: 5px;
+}
+.buttons > button:focus {
+  /* フォーカス状態で枠線の色を変更する */
+  border: 2px solid blue;
+}
